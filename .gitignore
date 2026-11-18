@@ -20,10 +20,12 @@ dist/
 # Archivos PDF (ignorar documentos personales/sensibles)
 pdfs_originales/*.pdf
 pdfs_comprimidos/*.pdf
+pdfs_unificados/*.pdf
 
 # Conservar las carpetas en Git
 !pdfs_originales/.gitkeep
 !pdfs_comprimidos/.gitkeep
+!pdfs_unificados/.gitkeep
 
 # IDEs y sistemas
 .vscode/
